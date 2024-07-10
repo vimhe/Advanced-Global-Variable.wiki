@@ -20,4 +20,4 @@ Open ProjectSetting，find plugins Global Setting Variable:
 ![6](https://github.com/vimhe/Advanced-Global-Variable/assets/118166128/a40508b4-d4b2-42a7-a454-e92263509f45)
 ![7](https://github.com/vimhe/Advanced-Global-Variable/assets/118166128/3165bfa1-f4db-4d17-a2fa-912b4a7c6334)
 
-## Example of can be found @ Youtube: https://youtu.be/3rAR3AMReqE
+## Example of can be found @ Youtube: https://youtu.be/WNh02gZhmRI
